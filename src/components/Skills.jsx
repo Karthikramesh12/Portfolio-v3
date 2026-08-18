@@ -29,7 +29,7 @@ export default function Skills() {
   useReveal(ref);
 
   return (
-    <section id="skills" ref={ref} className="relative py-28 md:py-36 px-6 md:px-10 bg-surface">
+    <section id="skills" ref={ref} className="relative py-28 md:py-36 px-6 md:px-10">
       <div className="max-w-6xl mx-auto">
         <div data-reveal className="flex items-center gap-3 mb-6">
           <span className="font-mono-tag text-xs text-accent">02</span>
@@ -45,7 +45,7 @@ export default function Skills() {
             <div
               key={g.title}
               data-reveal
-              className="group rounded-2xl border border-line bg-surface-2/40 p-8 hover:border-accent/50 hover:bg-surface-2 transition-colors duration-300"
+              className="group rounded-2xl border border-line bg-surface-2/85 p-8 hover:border-accent/50 hover:bg-surface-2 transition-colors duration-300"
             >
               <div className="flex items-center gap-3 mb-6">
                 <span className="w-10 h-10 rounded-full border border-line flex items-center justify-center text-accent font-display group-hover:border-accent transition-colors">

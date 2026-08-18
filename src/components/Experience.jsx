@@ -30,7 +30,7 @@ export default function Experience() {
   useReveal(ref);
 
   return (
-    <section id="experience" ref={ref} className="relative py-28 md:py-36 px-6 md:px-10 bg-surface">
+    <section id="experience" ref={ref} className="relative py-28 md:py-36 px-6 md:px-10">
       <div className="max-w-4xl mx-auto">
         <div data-reveal className="flex items-center gap-3 mb-6">
           <span className="font-mono-tag text-xs text-accent">04</span>

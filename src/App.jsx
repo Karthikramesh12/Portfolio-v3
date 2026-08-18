@@ -1,6 +1,7 @@
 import { useState } from "react";
 import Preloader from "./components/Preloader";
 import Cursor from "./components/Cursor";
+import BackgroundScene from "./components/BackgroundScene";
 import Nav from "./components/Nav";
 import Hero from "./components/Hero";
 import About from "./components/About";
@@ -18,10 +19,12 @@ export default function App() {
   return (
     <>
       <Preloader onDone={() => setLoaded(true)} />
+      <BackgroundScene />
+      <div className="fixed inset-0 z-[1] bg-ink/55 pointer-events-none" />
       <div className="grain" />
       <Cursor />
       <Nav />
-      <main className={`transition-opacity duration-700 ${loaded ? "opacity-100" : "opacity-0"}`}>
+      <main className={`relative z-10 transition-opacity duration-700 ${loaded ? "opacity-100" : "opacity-0"}`}>
         <Hero />
         <About />
         <Skills />

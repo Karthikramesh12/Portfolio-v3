@@ -1,6 +1,6 @@
 export default function Footer() {
   return (
-    <footer className="relative border-t border-line px-6 md:px-10 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+    <footer className="relative z-10 border-t border-line px-6 md:px-10 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
       <a href="#home" data-hover className="font-display text-lg font-semibold">
         KR<span className="text-accent">.</span>
       </a>

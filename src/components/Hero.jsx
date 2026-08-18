@@ -1,5 +1,4 @@
 import { motion } from "framer-motion";
-import HeroScene from "./HeroScene";
 
 const TICKER = ["Node.js", "React", "PostgreSQL", "Prisma", "Redis", "AWS", "WebSockets", "Express"];
 
@@ -23,11 +22,6 @@ const fadeUp = {
 export default function Hero() {
   return (
     <section id="home" className="relative min-h-screen flex flex-col justify-center overflow-hidden px-6 md:px-10 pt-28 pb-16">
-      <div className="absolute inset-0 -z-0 opacity-90">
-        <HeroScene />
-      </div>
-      <div className="absolute inset-0 -z-0 bg-gradient-to-b from-ink/10 via-ink/40 to-ink pointer-events-none" />
-
       <motion.div
         className="relative z-10 max-w-5xl"
         initial="hidden"
@@ -148,7 +142,7 @@ function SocialIcon({ type }) {
     );
   return (
     <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-      <path d="M1.5 4.5h21a1.5 1.5 0 0 1 1.5 1.5v12a1.5 1.5 0 0 1-1.5 1.5h-21A1.5 1.5 0 0 1 0 18V6a1.5 1.5 0 0 1 1.5-1.5Zm10.5 8L2.4 6h19.2L12 12.5Z" />
+      <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z" />
     </svg>
   );
 }

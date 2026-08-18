@@ -11,11 +11,27 @@ const LINKS = [
 
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false);
+  const [hidden, setHidden] = useState(false);
   const [active, setActive] = useState("#home");
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 20);
+    let lastY = window.scrollY;
+
+    const onScroll = () => {
+      const y = window.scrollY;
+      setScrolled(y > 20);
+
+      const goingDown = y > lastY;
+      if (y < 120) {
+        setHidden(false);
+      } else if (goingDown && y - lastY > 2) {
+        setHidden(true);
+      } else if (!goingDown && lastY - y > 2) {
+        setHidden(false);
+      }
+      lastY = y;
+    };
     window.addEventListener("scroll", onScroll, { passive: true });
 
     const sections = LINKS.map((l) => document.querySelector(l.href)).filter(Boolean);
@@ -43,7 +59,7 @@ export default function Nav() {
     <header
       className={`fixed top-0 inset-x-0 z-50 flex items-center justify-between px-6 md:px-10 transition-all duration-500 ${
         scrolled ? "py-3 bg-ink/80 backdrop-blur-md border-b border-line" : "py-6 bg-transparent"
-      }`}
+      } ${hidden && !open ? "-translate-y-full" : "translate-y-0"}`}
     >
       <a href="#home" data-hover className="font-display text-xl font-semibold tracking-tight">
         KR<span className="text-accent">.</span>

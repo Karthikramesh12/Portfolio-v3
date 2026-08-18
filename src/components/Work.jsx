@@ -159,7 +159,7 @@ export default function Work() {
                 i % 2 === 1 ? "md:[&>*:first-child]:order-2" : ""
               }`}
             >
-              <TiltCard className="rounded-2xl border border-line bg-surface-2/60 aspect-[4/3] overflow-hidden">
+              <TiltCard className="rounded-2xl border border-line bg-surface-2/85 aspect-[4/3] overflow-hidden">
                 <div className="w-full h-full flex flex-col">
                   <div className="flex items-center gap-1.5 px-4 py-3 border-b border-line">
                     <span className="w-2.5 h-2.5 rounded-full bg-[#ff5c5c]" />
@@ -173,7 +173,7 @@ export default function Work() {
               </TiltCard>
 
               <div>
-                <span className="font-mono-tag text-6xl text-line font-display block mb-4">{p.index}</span>
+                <span className="text-outline text-6xl font-display font-semibold block mb-4">{p.index}</span>
                 <h3 className="font-display text-3xl md:text-4xl font-semibold mb-2">{p.title}</h3>
                 <p className="text-accent font-mono-tag text-xs mb-5">{p.sub}</p>
                 <p className="text-muted leading-relaxed mb-6">{p.desc}</p>
@@ -210,7 +210,7 @@ export default function Work() {
                 rel="noopener noreferrer"
                 data-hover
                 data-reveal
-                className="group rounded-2xl border border-line p-6 hover:border-accent/50 hover:-translate-y-1 transition-all duration-300 flex flex-col"
+                className="group rounded-2xl border border-line bg-surface-2/85 p-6 hover:border-accent/50 hover:bg-surface-2 hover:-translate-y-1 transition-all duration-300 flex flex-col"
               >
                 <span className="text-2xl mb-6">{m.icon}</span>
                 <h4 className="font-display font-semibold mb-2">{m.title}</h4>

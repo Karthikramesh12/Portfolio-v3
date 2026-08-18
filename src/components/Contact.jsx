@@ -81,7 +81,11 @@ export default function Contact() {
           </div>
         </div>
 
-        <form data-reveal onSubmit={handleSubmit} className="space-y-5">
+        <form
+          data-reveal
+          onSubmit={handleSubmit}
+          className="space-y-5 rounded-2xl border border-line bg-surface-2/80 backdrop-blur-sm p-6 sm:p-8"
+        >
           <input type="hidden" name="access_key" value="4c10adac-d878-4b3d-80e9-f9e784f78084" />
           <input type="hidden" name="subject" value="New message from portfolio site" />
 
@@ -124,11 +128,11 @@ function Field({ id, name, label, type = "text", required, textarea }) {
         rows={textarea ? 5 : undefined}
         required={required}
         placeholder=" "
-        className="peer w-full bg-transparent border-b border-line focus:border-accent outline-none py-3 text-paper placeholder-transparent transition-colors resize-none"
+        className="peer w-full bg-ink/60 border border-line rounded-lg focus:border-accent outline-none px-4 pt-6 pb-2.5 text-paper placeholder-transparent transition-colors resize-none"
       />
       <label
         htmlFor={id}
-        className="absolute left-0 top-3 text-muted transition-all duration-200 peer-focus:-top-3.5 peer-focus:text-xs peer-focus:text-accent peer-[:not(:placeholder-shown)]:-top-3.5 peer-[:not(:placeholder-shown)]:text-xs"
+        className="absolute left-4 top-4 text-muted transition-all duration-200 peer-focus:top-2 peer-focus:text-xs peer-focus:text-accent peer-[:not(:placeholder-shown)]:top-2 peer-[:not(:placeholder-shown)]:text-xs"
       >
         {label}
       </label>
@@ -138,7 +142,7 @@ function Field({ id, name, label, type = "text", required, textarea }) {
 
 function Icon({ name }) {
   const paths = {
-    mail: "M1.5 4.5h21a1.5 1.5 0 0 1 1.5 1.5v12a1.5 1.5 0 0 1-1.5 1.5h-21A1.5 1.5 0 0 1 0 18V6a1.5 1.5 0 0 1 1.5-1.5Zm10.5 8L2.4 6h19.2L12 12.5Z",
+    mail: "M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z",
     phone: "M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1L6.6 10.8Z",
     pin: "M12 0C7.6 0 4 3.6 4 8c0 6 8 16 8 16s8-10 8-16c0-4.4-3.6-8-8-8Zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z",
     gh: "M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.79-.25.79-.55v-2.15c-3.2.7-3.87-1.35-3.87-1.35-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.72 1.26 3.38.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.58.24 2.75.12 3.04.74.8 1.18 1.82 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.05.78 2.12v3.14c0 .3.21.66.8.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z",
