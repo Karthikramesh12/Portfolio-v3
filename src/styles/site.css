@@ -15,7 +15,10 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+/* Smooth scrolling comes from Lenis (hooks.js). No visible scrollbars anywhere; the page and
+   panels still scroll with wheel, touch and keyboard. */
+html, * { scrollbar-width: none; }
+html::-webkit-scrollbar, *::-webkit-scrollbar { display: none; }
 body { margin: 0; background: #f1e3db; color: var(--ink); font-family: var(--font-body); -webkit-font-smoothing: antialiased; }
 a { color: inherit; }
 ::selection { background: var(--ink); color: #f1e3db; }
