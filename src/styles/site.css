@@ -198,7 +198,7 @@ main, .contact { position: relative; z-index: 6; }
   .era-years { position: static; flex-direction: row; flex-wrap: wrap; gap: 0 0.3em; font-size: clamp(30px, 11.5vw, 56px); }
   .numbers, .earlier { margin-left: 0; }
   .num-row { grid-template-columns: 110px 28px 1fr; }
-  .projects li { text-align: left; }
+  .projects li, .projects .project { text-align: left; }
 }
 
 @media (prefers-reduced-motion: reduce) {
