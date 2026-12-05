@@ -9,7 +9,7 @@ export const PROFILE = {
   city: "Bengaluru",
   cityCode: "BLR",
   timeZone: "Asia/Kolkata",
-  email: "karthiknee12@gmail.com",
+  email: "karthik@karthik-ramesh.dev",
   availability: "Taking new projects now",
   links: [
     { label: "GitHub", href: "https://github.com/Karthikramesh12" },
