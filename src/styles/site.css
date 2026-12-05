@@ -195,7 +195,7 @@ main, .contact { position: relative; z-index: 6; }
   .hdr-nav { gap: 14px; }
   .hdr-nav a:not(.btn):not([href="#work"]) { display: none; }
   .split, .era { grid-template-columns: 1fr; }
-  .era-years { position: static; flex-direction: row; gap: 0.3em; font-size: 56px; }
+  .era-years { position: static; flex-direction: row; flex-wrap: wrap; gap: 0 0.3em; font-size: clamp(30px, 11.5vw, 56px); }
   .numbers, .earlier { margin-left: 0; }
   .num-row { grid-template-columns: 110px 28px 1fr; }
   .projects li { text-align: left; }

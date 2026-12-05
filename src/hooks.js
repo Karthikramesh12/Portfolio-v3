@@ -2,8 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import Lenis from "lenis";
 
 // Smooth, eased page scrolling (Lenis, same feel as vegaedu.in: 1.2 s exponential ease-out).
-// Anchor links (#work, #contact) glide too. Touch keeps native scrolling, reduced motion keeps
-// normal scrolling, and `paused` stops it while the case-study panel is open.
+// Anchor links (#work, #contact) glide too. Touch swipes get the same eased glide (syncTouch), reduced
+// motion keeps normal scrolling, and `paused` stops it while the case-study panel is open.
 export function useSmoothScroll(paused) {
   const lenisRef = useRef(null);
   const reduced = usePrefersReducedMotion();
@@ -13,6 +13,9 @@ export function useSmoothScroll(paused) {
       duration: 1.2,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       smoothWheel: true,
+      syncTouch: true,
+      syncTouchLerp: 0.075,
+      touchInertiaExponent: 1.7,
       anchors: true,
       autoRaf: true,
     });
