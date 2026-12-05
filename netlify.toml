@@ -1,0 +1,10 @@
+# Netlify build settings. The custom domain is set in the Netlify dashboard; once it is the
+# primary domain, Netlify redirects karthikramesh.netlify.app to it on its own.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
