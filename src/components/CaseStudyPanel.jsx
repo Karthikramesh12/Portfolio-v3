@@ -35,6 +35,7 @@ export default function CaseStudyPanel({ slug, onClose, onNext, labelStyle = "pl
     <div
       ref={panelRef}
       className="csp"
+      data-lenis-prevent
       role="dialog"
       aria-modal="true"
       aria-labelledby="csp-title"

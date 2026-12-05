@@ -8,6 +8,7 @@ Personal portfolio for freelance backend and cloud work. One page of warm pastel
 
 - [Vite](https://vite.dev/) + [React](https://react.dev/), plain CSS, no UI kit
 - Canvas 2D for the paint-brush cursor, SVG for the architecture diagrams
+- [Lenis](https://lenis.darkroom.engineering/) for smooth scrolling (scrollbars hidden)
 - Fonts: Familjen Grotesk, Krona One and JetBrains Mono from Google Fonts
 
 ## Getting started
@@ -26,7 +27,7 @@ npm run lint     # oxlint
 src/
   App.jsx            the page: sections, header, side menu, section colours
   content.js         profile, services and every project's case study (text, request traces, terminal lines)
-  hooks.js           local time, hash routing for case studies (#work/<slug>), reduced motion, reveals
+  hooks.js           Lenis smooth scroll, local time, hash routing for case studies (#work/<slug>), reduced motion, reveals
   components/
     PaintCursor.jsx    dot cursor and round brush; floods the section at 70% coverage; off on touch,
                        for reduced motion and while scrolling

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { PROFILE, PROOF, SERVICES, HOW_I_WORK, PROJECTS, EARLIER } from "./content";
-import { useLocalTime, useHashProject, useReveal } from "./hooks";
+import { useLocalTime, useHashProject, useReveal, useSmoothScroll } from "./hooks";
 import CaseStudyPanel from "./components/CaseStudyPanel";
 import PaintCursor from "./components/PaintCursor";
 
@@ -422,6 +422,7 @@ export default function App() {
   const active = useActiveSection();
   const { slug, open, close } = useHashProject();
   useReveal(rootRef);
+  useSmoothScroll(Boolean(slug));
   // Paint flood: once the visitor paints most of the screen, the section takes that colour
   // until they scroll into another section.
   const [flood, setFlood] = useState(null);
